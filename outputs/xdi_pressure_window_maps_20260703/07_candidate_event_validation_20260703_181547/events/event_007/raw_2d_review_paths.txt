@@ -1,0 +1,11 @@
+0.7GPa	xy=Data/Cell_14_integrated/0p7GPa.xy	raw2d=
+10.4GPa	xy=Data/Cell_14_integrated/10p4GPa.xy	raw2d=
+10.4GPa	xy=Data/Cell_14_integrated/10p4GPa.xy	raw2d=
+10.4GPa	xy=Data/Cell_14_integrated/10p4GPa.xy	raw2d=
+10.4GPa	xy=Data/Cell_14_integrated/10p4GPa.xy	raw2d=
+13.3GPa	xy=Data/Cell_14_integrated/13p3GPa.xy	raw2d=
+13.3GPa	xy=Data/Cell_14_integrated/13p3GPa.xy	raw2d=
+13.3GPa	xy=Data/Cell_14_integrated/13p3GPa.xy	raw2d=
+15.6GPa	xy=Data/Cell_14_integrated/15p6GPa.xy	raw2d=
+15.6GPa	xy=Data/Cell_14_integrated/15p6GPa.xy	raw2d=
+15.6GPa	xy=Data/Cell_14_integrated/15p6GPa.xy	raw2d=

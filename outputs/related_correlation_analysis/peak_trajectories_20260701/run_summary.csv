@@ -1,0 +1,4 @@
+group,n_frames,mean_peaks_per_frame,n_trajectories,n_static,n_moving,n_other
+Cell_14,6,9.8,29,0,3,26
+Cell_29,11,11.7,50,0,11,39
+combined,17,11.1,81,0,10,71

@@ -1,0 +1,12 @@
+item,summary
+number_of_frames,16
+number_of_pressure_window_features,650
+number_of_peak_groups,622
+available_tier_columns,confidence_tier; tier_score
+available_raw_2d_image_paths,16
+available_reference_or_refinement_files,559
+ROI columns,roi_area; baseline_corrected_area
+NCC columns,ncc_zero_to_previous; ncc_to_previous; best_shift_deg_to_previous; ncc_zero_to_reference; ncc_to_reference; best_shift_deg_to_reference
+ACF columns,acf_lag1; acf_mean_abs; acf_dom_lag_deg; acf_dom_value; acf_to_previous; acf_similarity_change; acf_to_reference
+FWHM columns,dominant_peak_fwhm_deg
+center/position columns,window_center; local_max_position; dominant_peak_position

@@ -1,0 +1,13 @@
+frame_label,pressure_gpa,cell,decomp,path,peak_group,observed_2theta,observed_d_A,observed_q_invA,prominence,normalized_intensity,raw_intensity,fwhm_deg,width_estimate_deg,confidence_tier,source_methods
+0.7GPa,0.7,Cell_14,False,Data/Cell_14_integrated/0p7GPa.xy,220.0,9.593171,2.4713443076518606,2.5424159991488735,5.97812,0.0,0.173662,0.115016,0.115016,B,matched;residual;shoulder
+0.7GPa,0.7,Cell_14,False,Data/Cell_14_integrated/0p7GPa.xy,222.0,9.663288,2.4534542518457423,2.5609547447044196,0.012432,0.012432,0.186968,0.0,0.0,B,bump;shoulder
+0.7GPa,0.7,Cell_14,False,Data/Cell_14_integrated/0p7GPa.xy,228.0,9.915708,2.3911477598082347,2.627685922547708,397.372,1.03968,1.96406,0.165135,0.165135,A,bump;matched;micro;raw;residual;shoulder
+1.3GPa,1.3,Cell_14,False,Data/Cell_14_integrated/1p3GPa.xy,220.0,9.593171,2.4713443076518606,2.5424159991488735,6.62619,0.0,0.133733,0.0,0.0,B,matched;residual
+1.3GPa,1.3,Cell_14,False,Data/Cell_14_integrated/1p3GPa.xy,223.0,9.705358,2.442844493444257,2.572077479365332,0.00415132,0.0,0.157115,0.0519676,0.0519676,B,bump
+1.3GPa,1.3,Cell_14,False,Data/Cell_14_integrated/1p3GPa.xy,229.0,9.943755,2.3844202392694327,2.6350998048501317,456.608,1.22367,2.22377,0.166398,0.166398,A,bump;matched;micro;raw;residual;shoulder
+6.6GPa,6.6,Cell_14,False,Data/Cell_14_integrated/6p6GPa.xy,222.0,9.663288,2.4534542518457423,2.5609547447044196,20.3187,0.0,0.158587,0.0952717,0.0952717,B,matched;raw;residual;shoulder
+6.6GPa,6.6,Cell_14,False,Data/Cell_14_integrated/6p6GPa.xy,231.0,10.013872,2.3677666357338745,2.6536336868485995,204.585,0.342874,0.876498,0.0,0.0,A,bump;matched;micro;raw;residual;shoulder
+10.4GPa,10.4,Cell_14,False,Data/Cell_14_integrated/10p4GPa.xy,223.0,9.705358,2.442844493444257,2.572077479365332,13.1189,0.0,0.297396,0.0375469,0.0375469,B,matched;residual;shoulder
+13.3GPa,13.3,Cell_14,False,Data/Cell_14_integrated/13p3GPa.xy,218.0,9.523054,2.489498119597175,2.523876301700628,26.3757,26.3757,0.351882,0.0721651,0.0721651,A,bump;matched;micro;raw;shoulder
+15.6GPa,15.6,Cell_14,False,Data/Cell_14_integrated/15p6GPa.xy,221.0,9.635241,2.460579042907171,2.553539308274369,14.0173,0.0,0.366653,0.0,0.0,B,matched;raw;residual;shoulder
+15.6GPa,15.6,Cell_14,False,Data/Cell_14_integrated/15p6GPa.xy,228.0,9.929732,2.3877791230715273,2.6313930155722236,131.784,0.240759,0.891433,0.179709,0.179709,A,bump;matched;micro;raw;residual;shoulder

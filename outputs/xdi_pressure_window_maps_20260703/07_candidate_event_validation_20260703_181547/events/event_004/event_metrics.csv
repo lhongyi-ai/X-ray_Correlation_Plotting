@@ -1,0 +1,7 @@
+frame_label,pressure_gpa,cell,decomp,path,peak_group,observed_2theta,observed_d_A,observed_q_invA,prominence,normalized_intensity,raw_intensity,fwhm_deg,width_estimate_deg,confidence_tier,source_methods
+1GPa,1.0,Cell_29,False,Data/Cell_29_integrated/1p0GPa.xy,213.0,9.370664,2.529890974085342,2.483579478934349,906.975,1.87722,6.43261,0.194286,0.194286,A,bump;matched;micro;raw;residual;shoulder
+2.4GPa_decomp,2.4,Cell_29,True,Data/Cell_29_integrated/decomp-2p4GPa.xy,213.0,9.354848,2.5341586652451347,2.4793969664767617,78.9387,0.331055,1.01381,0.254189,0.254189,A,bump;matched;residual
+5GPa,5.0,Cell_29,False,Data/Cell_29_integrated/5p0GPa.xy,213.0,9.370664,2.529890974085342,2.483579478934349,0.00137496,0.00137496,0.128546,0.023612,0.023612,B,micro;raw
+6.2GPa,6.2,Cell_29,False,Data/Cell_29_integrated/6p2GPa.xy,213.0,9.370664,2.529890974085342,2.483579478934349,0.00408189,0.00408189,0.16777,0.0339379,0.0339379,B,micro;raw;shoulder
+9.8GPa,9.8,Cell_29,False,Data/Cell_29_integrated/9p8GPa.xy,213.0,9.354848,2.5341586652451347,2.4793969664767617,0.00353956,0.00353956,0.143553,0.0760465,0.0760465,B,shoulder
+9.8GPa,9.8,Cell_29,False,Data/Cell_29_integrated/9p8GPa.xy,213.0,9.370664,2.529890974085342,2.483579478934349,2.8973,2.8973,0.144577,0.0415577,0.0415577,A,matched;micro;raw

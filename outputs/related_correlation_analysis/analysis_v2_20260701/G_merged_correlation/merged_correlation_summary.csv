@@ -1,0 +1,3 @@
+group,n_pairs,mean_jaccard,slope_vs_dP
+within_cell,60,0.111,-0.0175
+cross_cell,60,0.031,0.0049

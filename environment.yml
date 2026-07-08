@@ -1,0 +1,17 @@
+name: uotexrd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pillow
+  - tifffile
+  - fabio
+  - pyfai
+  - scikit-image
+  - ipykernel
+  - jupyterlab
+  - pip

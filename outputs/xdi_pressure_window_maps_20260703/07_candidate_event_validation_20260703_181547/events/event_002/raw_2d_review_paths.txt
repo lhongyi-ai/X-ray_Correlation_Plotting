@@ -1,0 +1,10 @@
+1GPa	xy=Data/Cell_29_integrated/1p0GPa.xy	raw2d=
+1.5GPa	xy=Data/Cell_29_integrated/1p5GPa.xy	raw2d=
+1.5GPa	xy=Data/Cell_29_integrated/1p5GPa.xy	raw2d=
+2.3GPa	xy=Data/Cell_29_integrated/2p3GPa.xy	raw2d=
+2.3GPa	xy=Data/Cell_29_integrated/2p3GPa.xy	raw2d=
+5GPa	xy=Data/Cell_29_integrated/5p0GPa.xy	raw2d=
+7.4GPa	xy=Data/Cell_29_integrated/7p4GPa.xy	raw2d=
+8.5GPa	xy=Data/Cell_29_integrated/8p5GPa.xy	raw2d=
+9.8GPa	xy=Data/Cell_29_integrated/9p8GPa.xy	raw2d=
+12.8GPa	xy=Data/Cell_29_integrated/12p8GPa.xy	raw2d=

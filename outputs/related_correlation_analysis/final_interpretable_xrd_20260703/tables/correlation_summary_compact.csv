@@ -1,0 +1,5 @@
+source,group,n_pairs,mean_or_slope,extra
+per-cell Pearson,Cell_29,45,-0.04815,r=-0.594
+per-cell Pearson,Cell_14,15,-0.02203,r=-0.404
+merged position Jaccard,within_cell,60,0.111,slope=-0.0175
+merged position Jaccard,cross_cell,60,0.031,slope=0.0049

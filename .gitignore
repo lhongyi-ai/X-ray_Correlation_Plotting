@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.matplotlib/
+.streamlit_home/
+
+# Raw/large local-only inputs are intentionally not part of this plotting repo.
+Data/
+raw_data/
+raw_data.zip
+GSAS-II-build/
+
+# Explicitly exclude the automated ring filtering work that is out of scope here.
+outputs/auto_ring_filter*/
+scripts/auto_spot_ring_filter.py
+scripts/batch_auto_spot_ring_filter.py

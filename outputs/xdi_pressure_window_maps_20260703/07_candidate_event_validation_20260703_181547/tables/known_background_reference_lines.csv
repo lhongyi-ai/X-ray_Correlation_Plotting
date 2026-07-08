@@ -1,0 +1,14 @@
+reference_phase,reference_hkl,reference_d_A,reference_2theta,fixed,source
+diamond,"(1, 1, 1)",2.0594084101993952,11.518000133345176,True,local xrd_geometry constants
+diamond,"(2, 2, 0)",1.2611249442462076,18.862222276022663,True,local xrd_geometry constants
+diamond,"(3, 1, 1)",1.075490966108883,22.155957983212986,True,local xrd_geometry constants
+diamond,"(4, 0, 0)",0.89175,26.798521435546963,True,local xrd_geometry constants
+diamond,"(3, 3, 1)",0.8183259227162938,29.254283359312797,True,local xrd_geometry constants
+Ne(ambient),"(1, 1, 1)",2.557661692510042,9.26869499814117,False,local xrd_geometry constants
+Ne(ambient),"(2, 0, 0)",2.215,10.706471137700115,False,local xrd_geometry constants
+Ne(ambient),"(2, 2, 0)",1.5662415203282025,15.16343074040817,False,local xrd_geometry constants
+Re-gasket(ambient),"(1, 0, 0)",2.3910961398488353,9.915922600249443,False,local xrd_geometry constants
+Re-gasket(ambient),"(0, 0, 2)",2.228,10.64381989168558,False,local xrd_geometry constants
+Re-gasket(ambient),"(1, 0, 1)",2.106924781165316,11.257392042086664,False,local xrd_geometry constants
+Re-gasket(ambient),"(1, 0, 2)",1.630045267224179,14.566614397763319,False,local xrd_geometry constants
+Re-gasket(ambient),"(1, 1, 0)",1.3805,17.21817215879875,False,local xrd_geometry constants

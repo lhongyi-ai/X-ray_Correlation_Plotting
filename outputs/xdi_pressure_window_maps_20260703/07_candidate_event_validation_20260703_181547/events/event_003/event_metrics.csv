@@ -1,0 +1,2 @@
+frame_label,pressure_gpa,cell,decomp,path,peak_group,observed_2theta,observed_d_A,observed_q_invA,prominence,normalized_intensity,raw_intensity,fwhm_deg,width_estimate_deg,confidence_tier,source_methods
+5GPa,5.0,Cell_29,False,Data/Cell_29_integrated/5p0GPa.xy,219.0,9.560449,2.4797831002799127,2.5337640644741684,195.512,0.666724,1.75013,0.18874,0.18874,A,bump;matched;micro;raw;residual;shoulder

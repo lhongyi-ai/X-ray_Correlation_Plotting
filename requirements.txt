@@ -1,0 +1,14 @@
+pyFAI
+tifffile
+fabio
+numpy
+scipy
+pandas
+matplotlib
+pillow
+scikit-image
+ipykernel
+jupyterlab
+notebook
+seaborn
+requests

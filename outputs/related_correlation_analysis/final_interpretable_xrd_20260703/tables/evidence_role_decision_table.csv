@@ -1,0 +1,6 @@
+evidence,status,reason,manuscript_role
+per-peak ROI-area / peak-position maps,diagnostic only,spotty texture and over-detected peak groups make ROI intensity non-reproducible,"appendix / QC, not phase-transition proof"
+same-window and within-frame ACF/NCC maps,diagnostic only,ACF is translation-invariant and can score unrelated peak windows too high,method limitation / supporting diagnostic
+per-cell whole-pattern Pearson,supporting diagnostic,decays with pressure gap when cells are not pooled,validates pressure-series behavior within each cell
+refined Pnmm EOS and lattice parameters,main evidence,Cell_14 and Cell_29 follow one compression trend,central result figure
+raw-2D spot centroid tracking,main evidence,separates fixed non-sample spots from compressing sample spots,static artifact census and data-quality claim
